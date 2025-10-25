@@ -1,0 +1,20 @@
+module.exports = {
+  routes: [
+    {
+      method: 'GET',
+      path: '/services',
+      handler: 'service.find',
+      config: {
+        auth: false, // make public
+      },
+    },
+    {
+      method: 'GET',
+      path: '/services/:id',
+      handler: 'service.findOne',
+      config: {
+        auth: false, // make public
+      },
+    },
+  ],
+};
